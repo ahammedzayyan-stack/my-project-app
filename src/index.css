@@ -1,0 +1,21 @@
+/* Global Color Theme */
+:root {
+  --primary-teal: #00bcd4;
+  --primary-teal-dark: #0097a7;
+  --secondary-orange: #ff9800;
+  --secondary-orange-dark: #e65100;
+  --background-light: #f5f7fa;
+  --background-card: rgba(255, 255, 255, 0.9);
+  --text-primary: #2c3e50;
+  --text-secondary: #607d8b;
+  --accent-green: #4caf50;
+  --accent-red: #f44336;
+  --shadow-light: rgba(0, 188, 212, 0.1);
+  --shadow-dark: rgba(0, 188, 212, 0.2);
+}
+
+body {
+  background: linear-gradient(135deg, var(--background-light) 0%, #e8f4f8 100%);
+  color: var(--text-primary);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
